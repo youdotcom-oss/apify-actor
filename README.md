@@ -95,12 +95,12 @@ ignored, matching the upstream server. The profile ceiling still applies.
 
 ### Scoping tools
 
-| Control             | Example                              | Effect                                                   |
-| ------------------- | ------------------------------------ | -------------------------------------------------------- |
-| `?profile=free`     | `/mcp?profile=free`                  | `you-search` + `you-discover`, keyless, 100 queries/day. |
-| `?profile=discover` | `/mcp?profile=discover`              | `you-discover` only, keyless.                            |
-| `?tools=`           | `/mcp?tools=you-search,you-contents` | Comma-separated allowlist.                               |
-| `X-Allowed-Tools`   | `you-search,you-finance`             | Overrides `?tools=` when non-empty.                      |
+| Control                        | Example                              | Effect                                                   |
+| ------------------------------ | ------------------------------------ | -------------------------------------------------------- |
+| `?profile=free`                | `/mcp?profile=free`                  | `you-search` + `you-discover`, keyless, 100 queries/day. |
+| `/mcp/free?tools=you-discover` | `/mcp/free?tools=you-discover`       | `you-discover` only, keyless.                            |
+| `?tools=`                      | `/mcp?tools=you-search,you-contents` | Comma-separated allowlist.                               |
+| `X-Allowed-Tools`              | `you-search,you-finance`             | Overrides `?tools=` when non-empty.                      |
 
 `you-research` and `you-finance` are **not** in the default allowlist; request them explicitly. The
 default set is `you-search`, `you-contents`, `you-balance`, `you-discover`.
